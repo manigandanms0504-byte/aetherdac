@@ -1,17 +1,20 @@
 {
+  "id": "./index.html",
   "name": "AetherDAC Hi-Res Player",
   "short_name": "AetherDAC",
   "description": "Hi-Res DAC & Dolby Spatial Audio Player",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#090b10",
   "theme_color": "#090b10",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3b5.png",
-      "sizes": "72x72",
-      "type": "image/png"
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
