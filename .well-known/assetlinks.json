@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.manigandanms0504_byte.twa",
+        "sha256_cert_fingerprints": ["41:57:7E:15:FD:F7:F7:11:FE:3E:E2:F0:1F:01:DB:E7:27:CB:53:62:25:5D:F3:9C:F6:02:10:8F:00:2E:A3:08"]
+      }
+    }]
